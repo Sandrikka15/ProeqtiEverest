@@ -1,0 +1,70 @@
+.header {
+  width: 100%;
+  background: #eaeaea;
+  border-bottom: 1px solid #ddd;
+  box-shadow: #555;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 40px;
+  object-fit: contain;
+}
+
+.nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #4cc0c1;
+}
+
+.nav a.active {
+  color: #4cc0c1;
+  font-weight: 600;
+}
+
+.auth {
+  display: flex;
+  gap: 15px;
+}
+
+.auth a {
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.login {
+  color: #4cc0c1;
+  border: 1px solid #4cc0c1;
+}
+
+.login:hover {
+  background: #4cc0c1;
+  color: white;
+}
+
+.register {
+  background: #4cc0c1;
+  color: white;
+}
+
+.register:hover {
+  background: #36a5a6;
+}
